@@ -20,7 +20,7 @@ On a positive note, I finished all my tasks, and since my time underestimation w
 ### Wiam
 
 ### Overall team
-We implemented all of the user stories we had assigned for sprint 2, which was great.
+We implemented all of the user stories we had assigned for sprint 2, which is great!
 
 Most, if not all of us did, however, go past their time estimations. After discussing the problem, we know that part of the problem for all of us was that this was the first time we ever did Android development and thus needed some time to learn the basics and adapt; the other problem was that the tasks we took for this sprint were a little too demanding and we are striving to improve our estimations for sprint 3.
 
