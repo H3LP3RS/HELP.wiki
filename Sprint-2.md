@@ -7,6 +7,9 @@ I learnt at my cost that this element wasn't directly supported by our test envi
 I succeed to finish all my task for this week but take longer than expected. For the the future I should not underestimate time taken for testing.    
 
 ### Alexandre (Scrum Master)
+I somewhat underestimated the time required to finish my tasks and thus had to spend a few more hours on the project than I wanted to.
+
+On a positive note, I finished all my tasks, and since my time underestimation was mostly due to a lack of basic knowledge in Android development, this should be reduced a lot in the next weeks. I was also happy to have time to prepare a demo for the app and do further research on the facts about emergency services that make our app useful.
 
 ### Alexis
 
