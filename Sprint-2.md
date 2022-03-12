@@ -12,7 +12,13 @@ I somewhat underestimated the time required to finish my tasks and thus had to s
 On a positive note, I finished all my tasks, and since my time underestimation was mostly due to a lack of prior knowledge in Android development, this should be reduced a lot in the next weeks. I was also happy to have time to prepare a demo for the app and do further research on the facts about emergency services that make our app useful.
 
 ### Alexis
+I managed to complete all my tasks although I faced a few problems that will need to be solved during the next sprint (especially regarding a CI incompatibility).
 
+I also underestimated the time it took to code even basic functionalities, as I lacked any knowledge in Android. However, I am confident that this will be less of a problem next weeks.
+
+The only note I want to raise, is that we need a better organization when doing our PRs, to avoid stepping on ones toes when merging our work.
+
+Other than that, I believe it was a nice week that already saw a lot of progress.
 ### Emilien
 
 ### Hind
