@@ -30,4 +30,4 @@ We implemented all of the user stories we had assigned for sprint 2, which is gr
 
 Most, if not all of us did, however, go past their time estimations. After discussing the problem, we know that part of the problem for all of us was that this was the first time we ever did Android development and thus needed some time to learn the basics and adapt; the other problem was that the tasks we took for this sprint were a little too demanding and we are striving to improve our estimations for sprint 3.
 
-The standup meetings were great and worked well to keep us updated about everyone's progress and how we could help each other, especially when it came to combining our parts.
+The standup meetings were great and worked well to keep us updated about everyone's progress and how we could help each other, especially when it came to combining our parts, though we still need to communicate a bit better on this last part.
