@@ -19,7 +19,11 @@ I also underestimated the time it took to code even basic functionalities, as I 
 The only note I want to raise, is that we need a better organization when doing our PRs, to avoid stepping on ones toes when merging our work.
 
 Other than that, I believe it was a nice week that already saw a lot of progress.
+
 ### Emilien
+I managed to do my planned tasks in a reasonable amount of time and I am happy with how things went. It took some time to familirize myself with kotlin and managing the layouts, but I assume it's expected for the first few weeks since we need to "learn on the spot".
+
+Making the emergency phone call turned out to be faster than expected because launching an emergency call is not authorised for third-party apps, we are only able to dial it and leave the user press the "call" button, which can be summed up to starting a new intent. In the future I will make sure to investigate further the amount of work needed to for the tasks I plan on taking on so that I avoid this kind of surprises.
 
 ### Hind
 
