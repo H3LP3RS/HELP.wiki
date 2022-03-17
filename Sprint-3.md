@@ -3,6 +3,9 @@
 ### Adrien
 
 ### Alexandre
+This was a great week, my time estimates were close to the actual time the task took. Additionally, though it didn't seem easy to share a week's task at first, Hind and I managed to divide tasks quite well to be able to implement testing in parallel.
+
+What I could improve on would be to more thoroughly think through my plan when refactoring code since it took a couple of iterations to get it right (so as to enable easier testing).
 
 ### Alexis (Scrum Master)
 This has been a very good week. Great synergies and we definitely solved our merge races! 
