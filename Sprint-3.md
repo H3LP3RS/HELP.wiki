@@ -14,7 +14,7 @@ As a scrum master, I held productive short standup meetings.
 Looking forward to the next weeks!
 
 ### Emilien
-It's been a very formative week, I learned a lot on Google APIs and I am quite happy with the work I produced. I was able to produce the basic feature and tests that I planned, but I want to reserve next week to improve it, make it more user friendly and add more tests. I struggled a little bit to test the map with expresso because inner content of the map is inaccessible from expresso viewtree, but I have a couple ideas to counter that for next week that I want to discuss with the TAs and the team.
+It's been a very formative week, I learned a lot on Google APIs and I am quite happy with the work I produced. I was able to produce the basic feature and tests that I planned, but I want to reserve next week to improve it, make it more user friendly and add more tests. I struggled a little bit to test the map with expresso because the inner content of the map is inaccessible from expresso viewtree, but I have a couple ideas to counter that for next week that I want to discuss with the TAs and the team.
 
 ### Hind
 
