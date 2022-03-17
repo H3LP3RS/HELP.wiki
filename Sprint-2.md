@@ -31,6 +31,7 @@ I managed to complete my tasks on time and everything was working fine. We faced
 Overall the first week enabled me to familiarise myself with Android Studio, which will make future tasks smoother. Also I am so proud of what we've achieved in only 1 week. 
 
 ### Wiam
+I finished the tasks that were assigned to me this week. My time estimates were a bit off because this is the first time I use Kotlin and Android Studio and so I spent some time learning the basics. It is also very tempting to get sucked into spending more time doing things nicely as this is a fun project.
 
 ### Overall team
 We implemented all of the user stories we had assigned for sprint 2, which is great!
