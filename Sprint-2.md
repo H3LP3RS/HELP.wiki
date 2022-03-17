@@ -26,6 +26,9 @@ I managed to do my planned tasks in a reasonable amount of time and I am happy w
 Making the emergency phone call turned out to be faster than expected because launching an emergency call is not authorised for third-party apps, we are only able to dial it and leave the user press the "call" button, which can be summed up to starting a new intent. In the future I will make sure to investigate further the amount of work needed to for the tasks I plan on taking on so that I avoid this kind of surprises.
 
 ### Hind
+I managed to complete my tasks on time and everything was working fine. We faced some bugs due to the other members' fingerprints not being registered but I managed to solve them quickly.
+
+Overall the first week enabled me to familiarise myself with Android Studio, which will make future tasks smoother. Also I am so proud of what we've achieved in only 1 week. 
 
 ### Wiam
 
