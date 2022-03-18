@@ -20,6 +20,9 @@ Looking forward to the next weeks!
 It's been a very formative week, I learned a lot on Google APIs and I am quite happy with the work I produced. I was able to produce the basic feature and tests that I planned, but I want to reserve next week to improve it, make it more user friendly and add more tests. I struggled a little bit to test the map with expresso because the inner content of the map is inaccessible from expresso viewtree, but I have a couple ideas to counter that for next week that I want to discuss with the TAs and the team.
 
 ### Hind
+Overall everything went quite well this week. Me and Alexandre collaborated efficiently and managed to finish the task on time.
+
+In the beginning, we faced some difficulties to find the most effective way to refactor classes in order to do the mocking but once it was done, the testing part went smoothly.
 
 ### Wiam
 This was a really good week, I was able to work with different android studio's layouts. I successfully designed and implemented a functional sidebar menu. However, I encountered a bug that made me lose quite some time. 
