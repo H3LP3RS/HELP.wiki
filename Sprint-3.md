@@ -23,7 +23,8 @@ It's been a very formative week, I learned a lot on Google APIs and I am quite h
 
 ### Wiam
 This was a really good week, I was able to work with different android studio's layouts. I successfully designed and implemented a functional sidebar menu. However, I encountered a bug that made me lose quite some time. 
-Initially, I was supposed to work on two tasks this week. However, as the first one took longer than expected, I decided to leave the second one for another sprint rather than rush through it and produce code that is not good enough. I think I can say now that I'm familiar with espresso, kotlin, and android studio enough to make accurate time estimates, and hopefully from now on I will have no issue with this.
+
+Initially, I was supposed to work on two tasks this week. However, as the first one took longer than expected, I decided to leave the second one for another sprint rather than rush through it and produce code that is not good enough. I think I can say now that I'm familiar with espresso, kotlin, and android studio enough to make accurate time estimates, and hopefully, from now on I will have no issue with this.
 
 ### Overall team
 Overall we did a lot of progress again. We implemented lots of stories and more importantly increased the coverage to more than acceptable levels.
