@@ -22,7 +22,7 @@ It's been a very formative week, I learned a lot on Google APIs and I am quite h
 ### Hind
 Overall everything went quite well this week. Me and Alexandre collaborated efficiently and managed to finish the task on time.
 
-In the beginning, we faced some difficulties to find the most effective way to refactor classes in order to do the mocking but once it was done, the testing part went smoothly.
+In the beginning, we faced some difficulties finding the most effective way to refactor classes in order to do the mocking but once it was done, the testing part went smoothly. This helped me gain experience with mockito tests which would certainly be useful in future tasks. 
 
 ### Wiam
 This was a really good week, I was able to work with different android studio's layouts. I successfully designed and implemented a functional sidebar menu. However, I encountered a bug that made me lose quite some time. 
