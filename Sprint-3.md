@@ -2,6 +2,10 @@
 
 ### Adrien
 
+This was quite a good week my time estimate were pretty accurate and I archieve two finish what seems to be a final version of the medical card more than I took time to refactor and modularize the code to be simpler to understand.
+
+I still underestimate the time testing fancy grafical interface but with practice I got last week I still archieve to finish my task hardly on time. 
+
 ### Alexandre
 This was a great week, my time estimates were close to the actual time the task took. Additionally, though it didn't seem easy to share a week's task at first, Hind and I managed to divide tasks quite well to be able to implement the testing in parallel.
 
