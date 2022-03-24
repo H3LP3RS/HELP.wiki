@@ -2,13 +2,13 @@
 
 ### Adrien
 
-### Alexandre (Scrum Master)
+### Alexandre 
 
 ### Alexis
 
 ### Emilien
 
-### Hind
+### Hind (Scrum Master)
 
 ### Wiam
 
