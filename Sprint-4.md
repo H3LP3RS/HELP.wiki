@@ -2,6 +2,12 @@
 
 ### Adrien
 
+This week was a lot different than the others. It was a new experiance to work on the same task with another scrum member.
+It was pretty interesting to echange and sometime confront our idea for the implementation of the task.
+
+I didn't do lot of coding this we week but I had  a lot of reflection to have an overview of our database to implement the interface the best way possible. And then I had to learn a lot on firebase feature.
+Despite this reflection time everthing went well and we archieved to finish our task in the time we hestimated and even manage to add some demo for the sprint review. .
+
 ### Alexandre 
 
 ### Alexis
