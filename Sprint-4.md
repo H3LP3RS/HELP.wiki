@@ -21,6 +21,9 @@ This was a nice sprint, I managed to finish my task in a reasonable time. Implem
 Also as a scrum master, I managed to keep the standup meetings short and efficient.
 
 ### Wiam
+This week I implemented the search bar feature. Users can now look up features and start their activity directly from the search bar. I also implemented well-modularized tests that achieved 100% of coverage. I added a small tutorial for the rest of the team on how to add new features to the list view so that it can be populated by more elements during the upcoming weeks. 
+
+My time estimates this week were on point. I think the issue before was only considering the time it will take for me to implement a feature and neglecting the significant time it takes to actually implement tests.
 
 ### Overall team
 In this sprint we did significant progress in implementing our app features. We addressed several user stories that imply important parts such as the map and the database. 
