@@ -8,7 +8,11 @@ It was pretty interesting to echange and sometime confront our idea for the impl
 I didn't do lot of coding this we week but I had  a lot of reflection to have an overview of our database to implement the interface the best way possible. And then I had to learn a lot on firebase feature.
 Despite this reflection time everthing went well and we archieved to finish our task in the time we hestimated and even manage to add some demo for the sprint review. .
 
-### Alexandre 
+### Alexandre
+
+This was quite an interesting week, I learned a lot and my time estimates were nearly on point. I'm glad I allocated more time to search for an emergency numbers database since this was harder to find than I would have thought (I had to combine several databases to have one as complete as possible). For the rest, the implementation went quite smoothly.
+
+What I could improve on would be to do more research beforehand if my task relies on some external factor (here: the existence of such a database) to avoid any surprises during the sprint.
 
 ### Alexis
 
