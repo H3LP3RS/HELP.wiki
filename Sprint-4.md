@@ -16,6 +16,10 @@ What I could improve on would be to do more research beforehand if my task relie
 
 ### Alexis
 
+Very interesting week. Perhaps the best one till now. I learned how to work efficiently with another member of the team (Adrien). Our task was mainly conceptual, thus a lot more fun. Also, our estimates this week were spot on! Finally, the database being conceptualized, this paves the way for a lot of exciting new tasks.
+
+One minor setback we had this week was ONCE AGAIN related to Cirrus CI. For some reason, Firebase tests won't run on Cirrus (generate a timeout) even though the database is publicly accessible without any key. This was frustrating, as our coverage took a hit again for no reasons at all. Anyways, mocking the database is planned in future sprints.
+
 ### Emilien
 This week was nice. Considering I underestimated the time taken by my tasks those last few weeks I took a light task to be safe and it went well. I implemented a more intuitive UI for the map and changed the way we handled permissions. I also made a custom map but it does not seem to work for now which I cannot explain, I might have to translate it to a local JSON if we want to use it in the future. We seem to work well as a team and I am looking forward to next week.
 
