@@ -23,3 +23,12 @@ Also as a scrum master, I managed to keep the standup meetings short and efficie
 ### Wiam
 
 ### Overall team
+In this sprint we did significant progress in implementing our app features. We addressed several user stories that imply important parts such as the map and the database. 
+
+The main problem we faced is the difficulty or incapability of testing every single part of the code. This is mainly due to the fact that we use external libraries that require dependency injections which take some time to implement. Also, tests usually fail randomly on the CI which makes the merging take way longer than it should.
+
+Standup meetings were great and efficient, the time slots we plan are such that everyone can have time to add new features between the two meetings. 
+
+Overall, we are again very proud of what we've achieved so far!
+
+
