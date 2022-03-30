@@ -1,5 +1,5 @@
 # Summary for sprint 5
-Wiam Eddahri
+
 ### Adrien
 
 ### Alexandre
@@ -10,6 +10,6 @@ Wiam Eddahri
 
 ### Hind
 
-### Wiam
+### Wiam (Scrum master)
 
 ### Overall team
