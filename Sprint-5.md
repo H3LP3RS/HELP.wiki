@@ -9,6 +9,7 @@ This week, I worked on the mocking of the database. This was a neat task to do, 
 Team synergy stays great. We had to come up with new stories to add ~3 week work. I think they are really nice.
 
 ### Emilien
+This week I worked on the saving of local preferences on the remote database. It was quite challenging to find a format to communicate the data because of the type restrictions, in the end JSON turned out to be the easiest way but it took a while before I realised it. Appart from that, I'm quite happy with the work I produced and the fact that the local storage abstraction allows to save a copy remotely in total transparancy to the programmer. Regarding the tests I was missing a mocking for a firebase autheticated user but we discussed as a team that we would include that once we allow for a "custom authentication" since they will go hands in hands together. Next week I'll be working on the UI for the page on which users wait for help, I'm looking forward to develop my design skills ;)
 
 ### Hind
 This sprint was quite fun, working with Google Maps was not trivial but doing it with Alexandre made the task easier. For the defibrillators map, it was difficult to find a specific API so for now it's implemented only for AEDs in Lausanne.
