@@ -3,6 +3,9 @@
 ### Adrien
 
 ### Alexandre
+This week, I had two main tasks. The first one was short and went quite fast since it used some of the code I had worked on last week. For the second task, I worked with Hind on the Google directions API, we managed to share tasks well and I again found that working in pairs was really beneficial, on several occasions, she solved a bug that was blocking me, and vice-versa.
+
+Time estimates were on point, probably thanks to the fact that I had actually researched the task more thoroughly than before to be able to put a more accurate estimate. I'm very happy to see how our app is progressing!
 
 ### Alexis
 This week, I worked on the mocking of the database. This was a neat task to do, and I'm very happy with the result. My only frustration is that the JVM/Kotlin does not support compile-time macros. Thus, when running tests, developers have to activate a mocking flag at runtime, which is quite unfortunate. However, this is the only thing they have to do. All their code can stay as such, which is incredibly nice (only one line of code to switch between both versions). Estimates were once again spot on. Looking forward to finally really use this database I've been working on these last 2 weeks by setting up real time help alerts & other communication systems.
