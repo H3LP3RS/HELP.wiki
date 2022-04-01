@@ -29,6 +29,6 @@ My time estimate was on point this week. I spent quite some time choosing the be
 The only challenge I faced this week was due to Cirrus failing the tests I had written, which of course passed locally but not on Cirrus. 
 
 ### Overall team
-This is actually the first time we all work together in the same team. Surprisingly we don't feel that way, we are very compatible working styles and the stand-up meetings are quick and efficient. We are also currently brainstorming new user stories to implement. 
+This is actually the first time we all work together in the same team. Surprisingly we don't feel that way, we have very compatible working styles and the stand-up meetings are quick and efficient. We are also currently brainstorming new user stories to implement. 
 
-Overall, we are again very proud of what the new features that were implemented this week. 
+Overall, we are again very proud of the new features that were implemented this week. 
