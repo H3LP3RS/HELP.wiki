@@ -11,6 +11,9 @@ Team synergy stays great. We had to come up with new stories to add ~3 week work
 ### Emilien
 
 ### Hind
+This sprint was quite fun, working with Google Maps was not trivial but doing it with Alexandre made the task easier. For the defibrillators map, it was difficult to find a specific API so for now it's implemented only for AEDs in Lausanne.
+
+Overall the main challenges were linked to using the already available libraries, but again working in pairs helped a lot and I am happy with what we've achieved so far!
 
 ### Wiam (Scrum master)
 
