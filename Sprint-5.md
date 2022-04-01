@@ -1,7 +1,10 @@
 # Summary for sprint 5
 
 ### Adrien
-
+This week I work  on in 3 split medium task. It was the first time I worked on debbuging task and it worked pretty well and my time estimated were good.
+I discover that it is not really rewarding to work on bug since eventhough you spend some long time figuring out what was wrong on how to solve it the final result is really minimalist and is generally only 2-3 line in the PR.
+My other task was a UI and I'm really starting to enjoy xml coding
+ 
 ### Alexandre
 This week, I had two main tasks. The first one was short and went quite fast since it used some of the code I had worked on last week. For the second task, I worked with Hind on the Google directions API, we managed to share tasks well and I again found that working in pairs was really beneficial, on several occasions, she solved a bug that was blocking me, and vice-versa.
 
