@@ -16,5 +16,12 @@ This sprint was quite fun, working with Google Maps was not trivial but doing it
 Overall the main challenges were linked to using the already available libraries, but again working in pairs helped a lot and I am happy with what we've achieved so far!
 
 ### Wiam (Scrum master)
+This week I implemented a tutorial about the different features that were implemented so far in our app. I had the opportunity to work with some external libraries which was very interesting. I also learned how to set preferences in an app by using either the built-in Preference Manager or using the local storage implemented by one of my teammates this week. 
+
+My time estimate was on point this week. I spent quite some time choosing the best library to implement the tap target prompts that most suits our app, so I had to try on a few before making that decision. 
+The only challenge I faced this week was due to Cirrus failing the tests I had written, which of course passed locally but not on Cirrus. 
 
 ### Overall team
+This is actually the first time we all work together in the same team. Surprisingly we don't feel that way, we are very compatible working styles and the stand-up meetings are quick and efficient. We are also currently brainstorming new user stories to implement. 
+
+Overall, we are again very proud of what the new features that were implemented this week. 
