@@ -19,6 +19,9 @@ This week I worked on the page a user waits on after asking for help. Everything
 On a side note I worked on the same Branch than Alexandre because we realised that we were both using similar features and it would be more convenient to have direct access to each other's code.
 
 ### Hind
+In this sprint, I set up the connection between the app and the remote database by enabling storing, retrieving, and deleting the emergency information object. It was interesting to learn how to work with databases in a concrete project. The main challenge was to come up with good refactoring to set up the interface for the communication.
+
+Overall I managed to finish my task on time and had everything went quite well :)
 
 ### Wiam
 My tasks this week consisted in improving the UI and making it more uniform. I removed the default action bar and replaced it with our own custom toolbar that includes a couple of buttons for which I implemented tests. I initially thought I would have to rewrite tests I've implemented before, that's why I allocated 6 hours to this task, but I was able to find a quick way to make the previous tests work. So I decided to allocate more time to the second part of my task. I worked mainly on the design of the main page activity and the help parameters activity. I also added the text missing in the presentation of the app. Our app looks a lot better now ! 
