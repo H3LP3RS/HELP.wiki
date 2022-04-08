@@ -7,6 +7,9 @@
 ### Alexis
 
 ### Emilien (Scrum Master)
+This week I worked on the page a user waits on after asking for help. Everything went fine and it was nice to learn more about making a nice UI compared to what I did in the first week :). Unfortunately the database side has not been implemented yet because we want to brainstorm more on the right format the requests should take so that we can still have a nice follow-up without having to broadcast information to all users, therefore the "live-information" part of my activity is not yet used, but still implemented. 
+
+On a side note I worked on the same Branch than Alexandre because we realised that we were both using similar features and it would be more convenient to have direct access to each other's code.
 
 ### Hind
 
@@ -16,3 +19,6 @@ My tasks this week consisted in improving the UI and making it more uniform. I r
 I had no significant issues this week, everything went well. ( No unpleasant surprises from Cirrus :) )
 
 ### Overall team
+This week the team made great progress towards the app's main goal: notifying users nearby. Although we worked on features that are all linked together we managed to communicate and move forward as a team. We also started refactoring the code and realised that refactoring will also be a key part in having a final product that works properly with the different activities smoothly linked together in harmony. 
+
+Once again we are quite proud of the work we produced this week.
