@@ -1,6 +1,9 @@
 # Summary for sprint 6
 
 ### Adrien
+This week was kind the routine. I started a new thing creating the notification service. All worked well. The biggest difficulty was once again the testing since notification are out of the scope of the app and then espresso doesn't work. I solve this by using another analogous library.
+
+It 's the first week I finished early my work because I clearly surestimated the difficulty of notification. 
 
 ### Alexandre
 This was a very interesting week. Emilien and I noticed early on that a lot of the functionalities required in our activities would be somewhat similar so we decided to work on the same branch directly. I am glad that we are at a point in the course where making such on-the-fly adaptations in the way we work is not a problem and doesn't induce delays in our work.
