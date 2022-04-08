@@ -9,6 +9,10 @@ For improvements on my part, my time estimates were partly off due to the fact t
 
 ### Alexis
 
+This week I took three tasks. Two were simple bugfixes/small enhancements and one was a global refactoring/coverage increase task. The two first tasks went really well, it took a bit shorter than expected. However, I underestimated the refactoring task by quite a bit. This is the first time I refactor the code of somebody else and I think we should probably have done refactoring earlier. Indeed, I had to choose what to change and what not. I thus prioritized uniformizing some crucial common practices so that developers don't do the same mistake again. I had to adapt a lot of tests while doing this, which is probably the source of my underestimation. Nevertheless, the work was very useful and is appreciated by the team! We should definitely do more of these tasks in the future.
+
+Additionnaly, I put a particular attention into PR reviews and PR briefs. I developed what I did more than usual and gave more comments to my teammates.
+
 ### Emilien (Scrum Master)
 This week I worked on the page a user waits on after asking for help. Everything went fine and it was nice to learn more about making a nice UI compared to what I did in the first week :). Unfortunately the database side has not been implemented yet because we want to brainstorm more on the right format the requests should take so that we can still have a nice follow-up without having to broadcast information to all users, therefore the "live-information" part of my activity is not yet used, but still implemented. 
 
