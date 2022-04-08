@@ -3,6 +3,9 @@
 ### Adrien
 
 ### Alexandre
+This was a very interesting week. Emilien and I noticed early on that a lot of the functionalities required in our activities would be somewhat similar so we decided to work on the same branch directly. I am glad that we are at a point in the course where making such on-the-fly adaptations in the way we work is not a problem and doesn't induce delays in our work.
+
+For improvements on my part, my time estimates were partly off due to the fact that I somewhat underestimated the amount of refactoring that would be necessary to avoid a lot of code duplication concerning the map. I am nevertheless happy to have implemented these refactorings as they will make working with maps much cleaner and easier in the future.
 
 ### Alexis
 
