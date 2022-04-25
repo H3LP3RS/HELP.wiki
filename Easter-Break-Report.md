@@ -16,3 +16,5 @@ During this sprint, my main task was to create a new portal for medical professi
 With this I have finished all my tasks for this sprint.
 
 ### Wiam
+My tasks during this sprint were about the front end of the messaging feature we decided to include in our app. To this end, I designed the   Chat Activity and the Latest Messages UI. As well as, the new conversation, sent and received text messages design. I also worked on the mechanism that displays the correct message on the correct layout based on the messenger's value. 
+I had decided to work on this during the spring break week, so I am now done with this task and have already merged my branch. 
