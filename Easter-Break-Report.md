@@ -8,6 +8,10 @@ Since I have scheduled my time to finish my task last week, I'm now done for thi
 
 ### Alexis
 
+During these last two weeks, I worked on implementing an end-to-end communication alert system that is set up in case of an emergency. This complex task has already been started (and split) during the last sprints by other teammates, but the most important bit of putting everything together was still present. I thus adapted the existing bits of code of both parts of the communication to make them compatible with each other. Since there were a lot of bugs in the existing code base, it took a bit long than expected (circa 9h). Nevertheless, I made the basic case (as well as some edge cases) work efficiently with little changes to my teammates code. 
+
+I still have to clean up my code, add documentation and tests to achieve my final goals as set in the sprint planning. This will probably take me circa 5h, which means that I am still on track for 14h this sprint. 
+
 ### Emilien
 During the first week of this sprint, I worked on fixing the tests for the activity AwaitHelp so that they pass on Cirrus and implemented a feature that allows the users to indicate an emergency contact that they can call easily while asking for help. The contact is also communicated to the person coming to help. A challenge that consumed quite a lot of time was that I first went on the idea that the user would be able to select its emergency contact from its own contacts registered on its phone. After a significant time investment I resolved to a simpler version asking the user to manually enter its emergency contact, but the basis for using the phone's contacts exists and will probably be a feature for a next sprint.
 
