@@ -1,6 +1,8 @@
 ### Adrien
 Last week I worked on two main tasks. In the first one I fixed an urgent bug in the sign in activity with the help of Alexis. The second one was to design multiple logo for the app and let the team chose which one they prefer. 
 
+What I still need to do in this sprint is first (after the vote) change the design to of the app to fit the new choosen logo. Another task I need to do is implement UI for the settings activity.
+
 ### Alexandre
 During these two last weeks, I implemented the backend of the messaging app. My task consisted in finding a communication protocol to create conversations between the person in need of help and any user willing to help. I then implemented this protocol by creating the objects related to the messaging and adding communication to the database to create conversations. The main challenges resided in the fact that most of the communication is concurrent and I thus had to do quite a few additions to our database to allow for such concurrent accesses.
 
