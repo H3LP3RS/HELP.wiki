@@ -9,6 +9,7 @@ Since I have scheduled my time to finish my task last week, I'm now done for thi
 ### Alexis
 
 ### Emilien
+During the first week of this sprint, I worked on fixing the tests for the activity AwaitHelp so that they pass on Cirrus and implemented a feature that allows the users to indicate an emergency contact that they can call easily while asking for help. The contact is also communicated to the person coming to help. A challenge that consumed quite a lot of time was that I first went on the idea that the user would be able to select its emergency contact from its own contacts registered on its phone. After a significant time investment I resolved to a simpler version asking the user to manually enter its emergency contact, but the basis for using the phone's contacts exists and will probably be a feature for a next sprint.
 
 ### Hind
 During this sprint, my main task was to create a new portal for medical professionals. I implemented the authentication mechanism which requests a proof file of the professional status of the user, once it's uploaded it is stored in Firebase cloud storage for validation and the user is not asked to be authenticated again. I also designed the main page of the new portal with the relevant parts.
