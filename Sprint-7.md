@@ -10,6 +10,9 @@ Other task was making Ui for the setting activity which I am now use to and did 
 This was a nice long sprint ! I chose to work on several small tasks during this sprint which was not my best decision. Test and problem solving on the first tasks got overwhelming and I did not have the chance to go all the way through with what I had planned, but I am happy to have finally solved all the misterious problems I encountered in the previous sprint. In the following sprint I will be able to quickly implement the refactoring I had planned this week and address some of the remarks we received over the break. I will also make sure to take tasks that are related together so as to avoid the overhead of context switching :)
 
 ### Hind
+In this 2 weeks sprint, I implemented a new feature that consists of creating a new portal specific to the medical professionals. The main challenge was to find a secure way to authenticate the professional users in addition to the Google sign-in. The idea is to ask the user to upload proof of his/her professional status. It was interesting to learn how to access documents on the used device and manipulate them.
+
+This sprint was quite fun and I managed to finish my tasks on the estimated time during the holiday.
 
 ### Wiam
 
