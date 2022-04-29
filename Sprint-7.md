@@ -13,6 +13,6 @@ Other task was making Ui for the setting activity which I am now use to and did 
 ### Wiam
 
 ### Overall team
-The team has worked very well this week and everybody is happy to be able to begin every pieces of our app together. Communication between team meber is really great and eventhough  we had to cut ties during eastern break evrything returned back to normal at the end of the break.
+The team has worked very well this week and everybody is happy to be able to begin every pieces of our app together. Communication between team meber is really great and eventhough  we had to cut ties during the easter break everything returned back to normal at the end of the break.
 This week we also had to chose between 5 possible logo design for our app. So we organized a votation in which every member could choose their favorite one. And king of surprisingly every member voted for the same logo.
 
