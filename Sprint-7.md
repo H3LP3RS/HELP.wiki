@@ -2,7 +2,9 @@
 ### Adrien (Scrum Master)
 This was my first 2 week sprint so I worked on multiple and varied task. First we add to quick find a bug on the sign in page but working with alexis on it make it really fast. 
 Other task was making Ui for the setting activity which I am now use to and did not take me more time s supposed. My last task was to design multiple design for the app and propose them to the team. I was a bit off on this task because I clearly underestimated the time taken after the choice was made to adapt the chosen logo for the app purpose. I compensate this by doing a bit less design refactoring this week which will be done eventually in next sprint.
+
 ### Alexandre
+I really liked this longer sprint, it allowed me to make much more significant progress than usual shorter sprints. My task was to write the backend of the messaging, it thus consisted in a lot more thinking (about how the communication should work for example) than usual which was refreshing. I am happy I had allocated more time for the implementation of the sending and retrieval of messages since it required changes to the database and its implementation. All in all, my time estimates were nearly on point which I'm quite happy about.
 
 ### Alexis
 
