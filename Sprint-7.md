@@ -5,16 +5,15 @@ Other task was making Ui for the setting activity which I am now use to and did 
 ### Alexandre
 
 ### Alexis
-First 2 week sprint, so the amount of work to do was obviously longer than usual. I had to implement the full end-to-end alert communication system based on bits of code that were already implemented by various team members before. This turned out to be more complex than expected, since a lot of work had to be put into making these parts consistent. This explains why I went overtime for this task. Anyways, I'm happy with the result.
 
-Another issue I had this sprint was during the merge, since we are in 2 week sprint, coordination is harder and the merge took several hours to complete. 
 ### Emilien
+This was a nice long sprint ! I chose to work on several small tasks during this sprint which was not my best decision. Test and problem solving on the first tasks got overwhelming and I did not have the chance to go all the way through with what I had planned, but I am happy to have finally solved all the misterious problems I encountered in the previous sprint. In the following sprint I will be able to quickly implement the refactoring I had planned this week and address some of the remarks we received over the break. I will also make sure to take tasks that are related together so as to avoid the overhead of context switching :)
 
 ### Hind
 
 ### Wiam
 
 ### Overall team
-The team has worked very well this week and everybody is happy to be able to begin every pieces of our app together. Communication between team member is really great and eventhough  we had to cut ties during the easter break everything returned back to normal at the end of the break.
-This week we also had to chose between 5 possible logo design for our app. So we organized a votation in which every member could choose their favorite one. And kind of surprisingly every member voted for the same logo.
+The team has worked very well this week and everybody is happy to be able to begin every pieces of our app together. Communication between team meber is really great and eventhough  we had to cut ties during the easter break everything returned back to normal at the end of the break.
+This week we also had to chose between 5 possible logo design for our app. So we organized a votation in which every member could choose their favorite one. And king of surprisingly every member voted for the same logo.
 
