@@ -5,7 +5,8 @@ Other task was making Ui for the setting activity which I am now use to and did 
 ### Alexandre
 
 ### Alexis
-First 2 week sprint, so the amount of work to do was obviously longer than usual. I had to implement the full end-to-end alert communication system based on bits of code that were already implemented by various team members before. This turned out to be more complex than expected, since a lot of work had to be put into making these parts consistent. This explains why I went overtime for this task. Anyways, I'm happy with the result even though it took a bit longer than what I wanted.
+First 2 week sprint, so the amount of work to do was obviously longer than usual. I had to implement the full end-to-end alert communication system based on bits of code that were already implemented by various team members before. This turned out to be more complex than expected, since a lot of work had to be put into making these parts consistent. This explains why I went overtime for this task. Anyways, I'm happy with the result.
+
 Another issue I had this sprint was during the merge, since we are in 2 week sprint, coordination is harder and the merge took several hours to complete. 
 ### Emilien
 
