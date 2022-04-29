@@ -20,6 +20,7 @@ In this 2 weeks sprint, I implemented a new feature that consists of creating a 
 This sprint was quite fun and I managed to finish my tasks on the estimated time during the holiday.
 
 ### Wiam
+In this two weeks sprint, I worked on the messaging feature. The main challenge was to be able to link the front end and backend of this feature. It was a very interesting sprint though.
 
 ### Overall team
 The team has worked very well this week and everybody is happy to be able to begin every pieces of our app together. Communication between team meber is really great and eventhough  we had to cut ties during the easter break everything returned back to normal at the end of the break.
