@@ -18,7 +18,10 @@ Concerning the cache, we did not have the time to fully integrate it this sprint
 
 ### Emilien
 This was a nice sprint. I handled my workload much better than last sprint and indeed it was a bit healthier to have less many, but more important tasks. The team coordination was also great and we are getting a lot more efficient. I am keeping a minor PR for the future because the current state of the map makes it too hard to test, but appart from that I completed my tasks. For next the last sprints I believe that refactoring and perfectioning the current features will be a priority (and a must).
-Hind
+### Hind
+In this 2 weeks, I implemented 2 new features in the professional portal: The profile page where users can update their professional data in the database and the forum UI. The main challenges were to figure out the most appropriate design since there are many intercommunicating activities and the UI changes according to the database updates. Also, coordinating with the backend team was a bit challenging since many changes were made at the end to make things compatible.
+
+Overall it was really fun to design the forum with Wiam and add new interesting features to the app.
 
 ### Wiam
 During these two weeks, I worked on two different tasks. The first one was about adding a child event listener to our database implementation in order to correctly add listeners to conversations and delete conversations after the emergency has ended or either the helpee or helper cancels. This first task was really interesting and required reading a lot of firebase documentation. The second task included working on the UI of the forum with Hind. We worked really well together.
