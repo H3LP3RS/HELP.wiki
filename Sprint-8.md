@@ -1,5 +1,9 @@
 # Summary for sprint 8
 ### Adrien
+In this two weeks I did 4 different small task: some bug fix and some design refont for the normal part of the sprint, and the professional theme selection and the encryption of message for the destabilization sprint. It was kind of complicated to jump into an idea which wasn't our at first but at the end it worked kind of well.
+
+This week I also work in team with Emilien on the end-to-end encryption. It was pretty interesting to share and confront our idea on the encryption to use. And it was really useful to have two user for the testing of this features.
+
 ### Alexandre (Scrum Master)
 My tasks this sprint were a refactoring, a fix, and an implementation of the forum backend. To keep the time requirements down, 2 of these tasks were done in pairs with Alexis which went really well, we quickly found good ways to split these tasks in order to be able to work in parallel and I feel like our communication about what we had to implement always was quite clear.
 
