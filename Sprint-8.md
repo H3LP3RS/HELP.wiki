@@ -20,7 +20,7 @@ Concerning the cache, we did not have the time to fully integrate it this sprint
 ### Hind
 
 ### Wiam
-
+During these two weeks, I worked on two different tasks. The first one was about adding a child event listener to our database implementation in order to correctly add listeners to conversations and delete conversations after the emergency has ended or either the helpee or helper cancels. This first task was really interesting and required reading a lot of firebase documentation. The second task included working on the UI of the forum with Hind. We worked really well together. 
 ### Overall team
 
 This was probably our most challenging sprint but also clearly our most productive one. The destabilization tasks really tested our abilities to split work to implement quite large tasks in parallel and our capacity to communicate to orchestrate these tasks but we seem to have succeeded quite well at that! There was a small issue at first related to the time estimates of the initial tasks we were given but everything went very smoothly by speaking with our TAs
