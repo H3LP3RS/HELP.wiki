@@ -10,7 +10,7 @@ For this second double-week sprint I had to implement the structure of the forum
 
 My other tasks concerned the big chat refactoring I had to do with Alexandre. Although the refactor itself took the estimated amount of time, we had to do a big merge on the main branch that took a lot of time (adding these 2 weeks new features). Finally, my notification debug and enhancement task went completely fine.
 
-Concerning the cache, we did not have the time to fully integrate it this sprint. The code is there and should be working, but since 2 week was a tight schedule for a from scratch implementation I will probably do the full integration next sprint.
+Concerning the cache, we did not have the time to fully integrate it this sprint. The code is there and should be working, but since 2 weeks was a tight schedule for a from scratch forum implementation I will probably do the full integration next sprint.
 
 ### Emilien
 
