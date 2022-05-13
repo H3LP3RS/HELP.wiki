@@ -1,3 +1,4 @@
+# Summary for sprint 8
 ### Adrien
 ### Alexandre (Scrum Master)
 My tasks this sprint were a refactoring, a fix, and an implementation of the forum backend. To keep the time requirements down, 2 of these tasks were done in pairs with Alexis which went really well, we quickly found good ways to split these tasks in order to be able to work in parallel and I feel like our communication about what we had to implement always was quite clear.
