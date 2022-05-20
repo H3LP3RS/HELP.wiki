@@ -3,6 +3,7 @@
 ### Adrien
 
 ### Alexandre
+My task this week was to address the majority of the comments in the code review. This was maybe not the most interesting task but was definitely necessary. This task also required some collaboration with the rest of the team since it was necessary that I merge after everyone but this went well. The time estimates went quite well since I had already done more than I expected within the time estimate.
 
 ### Alexis (SM)
 
