@@ -11,6 +11,7 @@ My task this week took a lot longer than expected, since I overestimated Firebas
 I still have to mock the forum listener, which I will do next sprint. Also, now the cache integration can finally be done and tested without blindness.
 
 ### Emilien
+This week I worked on together with Adrien on the end-2-end encryption feature, as well as implemented an option for the users to use the app as guest, without signing in. I am happy with how things went this week, the refactoring is making the code base very easy and pleasant to work with and the app looks awesome :D. I'm looking forward to the last sprint so that we can have a finished product to make our TAs proud in the competition.
 
 ### Hind
 
