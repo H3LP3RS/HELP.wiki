@@ -6,7 +6,9 @@
 
 ### Alexis (SM)
 
-My task this week took a lot longer than expected, since I overestimated Firebase's forum ability to be mocked. Also, there were a lot of unexpected bugs in our codebase (forum & database) that had to be fixed in order to achieve my task. However, I'm happy with the result, the coverage increased a bit (even though I only adapted the existing tests, not even adding new ones yet!). I still have to mock the forum listener, which I will do next sprint. Also, now the cache integration can finally be done and tested without blindness.
+My task this week took a lot longer than expected, since I overestimated Firebase's forum ability to be mocked. Also, there were a lot of unexpected bugs in our codebase (forum & database) that had to be fixed in order to achieve my task. However, I'm happy with the result, the coverage increased a bit (even though I only adapted the existing tests, not even adding new ones yet!).
+
+I still have to mock the forum listener, which I will do next sprint. Also, now the cache integration can finally be done and tested without blindness.
 
 ### Emilien
 
