@@ -20,6 +20,9 @@ This sprint was more about making the app fully functional, so I took the task t
 It was really fun implementing the rating feature, so sad the end is approaching really fast :(
 
 ### Wiam
+During this sprint, I worked on 3 separate tasks. The most important one was figuring out the local storage bug which was a bit time-consuming but it's all good now. I also worked on the post notifications. Previously, when a professional accepted to receive notifications from a specific forum category, he would receive a notification for every post and every reply to every post in that category. This is now fixed by differentiating between a post and a reply to a post. Moreover, when a user makes a new post he can now specify whether he wants to receive notifications when someone replies to his post or not.
+
+I also added the post time to forum posts. 
 
 ### Overall team
 
