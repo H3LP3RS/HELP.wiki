@@ -14,6 +14,9 @@ I still have to mock the forum listener, which I will do next sprint. Also, now 
 This week I worked together with Adrien on the end-2-end encryption feature, as well as implemented an option for the users to use the app as guest, without signing in. I am happy with how things went this week, the refactoring is making the code base very easy and pleasant to work with and the app looks awesome :D. I'm looking forward to the last sprint so that we can have a finished product to make our TAs proud in the competition.
 
 ### Hind
+This sprint was more about making the app fully functional, so I took the task to link all the missing buttons with their functionalities. This includes implementing the rating feature which enables saving users' feedback on our database. On top of that, I implemented the direct sign-in to the app independently from Firebase, which is important in order to have a fully offline mode. Thankfully, I didn't encounter any big problems during this sprint.
+
+It was really fun implementing the rating feature, so sad the end is approaching really fast :(
 
 ### Wiam
 
