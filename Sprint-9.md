@@ -1,6 +1,9 @@
 # Summary for sprint 9
 
 ### Adrien
+This week is a return to one week sprint and was kind of weird to come back to more small task. 
+Everything went well and time estimated were cool. Working with Emilien on end-to-end encryption s always a good time.
+the only difficulty I had is when to merge the design-refont which was separated from the main from 4 weeks was king of a hard time. 
 
 ### Alexandre
 My task this week was to address the majority of the comments in the code review. This was maybe not the most interesting task but was definitely necessary. This task also required some collaboration with the rest of the team since it was necessary that I merge after everyone but this went well. The time estimates went quite well since I had already done more than I expected within the time estimate.
