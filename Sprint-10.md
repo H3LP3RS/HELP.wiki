@@ -5,6 +5,10 @@
 
 ### Alexis
 
+Best sprint so far. I finished implementing the cache and the forum mocking which were very difficult tasks but I finally made it work very elegantly. A lot of comments and interactivity on the PR made it even nicer. It was very rewarding finally being able to see all the bits coming together and I think it is safe to say that we can be happy of the result. 
+
+The team was great and I will definitely miss it! 
+
 ### Emilien
 
 This last sprint was as nice as always. I worked on re-instating the tests that we put aside because of Cirrus and making sure the app works on multiple & different (real) android devices. It was nice to work on the finitions of the app, the video and present our work to everyone. It's a nice reward to have finished our app, although the results of the BoA is a bit sad :(.
