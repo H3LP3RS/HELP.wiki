@@ -15,5 +15,8 @@ I'm going to miss working with this team 💯
 
 ### Wiam
 
+I worked on two different tasks these two weeks. The first was rather easy, I resolved most code climate issues. I also deleted all the unused strings, colors, dimensions, and images, and also duplicated ones. For my second task, I added the possibility for users to sign up to our app anonymously on firebase, in which case we developers or any person who gets a hold of our database can't map a user id to the email account used to sign in and thus have access to their medical data. I also allowed users to now choose their own username which is displayed on the forum when they either ask or answer questions. 
+Overall, this was a very good sprint. Unfortunately, this is our last, and I am definitely going to miss everybody :'( 
+
 ### Overall team
 
