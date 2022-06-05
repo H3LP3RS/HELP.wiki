@@ -1,6 +1,10 @@
 # Summary for sprint 10
 ### Adrien
 
+This was our last sprint and I didn't do much programming in this one. I spent the majority of the sprint working on the video editing which took me a lot longer than I expected. But that was not of waste of time and we were really happy of the final result,
+On the programming side of this sprint I fix some bug with some button in the app and add some test to improve the code coverage of our app.
+Overall that was a good final sprint and I will definitely miss working with you guys ❤️‍🔥  
+
 ### Alexandre
 
 ### Alexis
