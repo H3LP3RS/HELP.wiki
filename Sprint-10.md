@@ -7,6 +7,10 @@ Overall that was a good final sprint and I will definitely miss working with you
 
 ### Alexandre
 
+This was a great sprint to end this course. On the work side, nothing that interesting, I continued refactoring our codebase according to the comments and tried tackling the infamous global context which, unsurprisingly, took a lot of time and basically affected every file in the project. It was really fun preparing the video and the presentation!
+
+I am very happy of what we have achieved as a group and will really miss our team!
+
 ### Alexis
 
 Best sprint so far. I finished implementing the cache and the forum mocking which were very difficult tasks but I finally made it work very elegantly. A lot of comments and interactivity on the PR made it even nicer. It was very rewarding finally being able to see all the bits coming together and I think it is safe to say that we can be happy of the result. 
