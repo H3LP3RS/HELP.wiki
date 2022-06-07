@@ -9,7 +9,7 @@ Overall that was a good final sprint and I will definitely miss working with you
 
 This was a great sprint to end this course. On the work side, nothing that interesting, I continued refactoring our codebase according to the comments and tried tackling the infamous global context which, unsurprisingly, took a lot of time and basically affected every file in the project. It was really fun preparing the video and the presentation!
 
-I am very happy of what we have achieved as a group and will really miss our team!
+I am very happy of what we have achieved and will really miss our team!
 
 ### Alexis
 
