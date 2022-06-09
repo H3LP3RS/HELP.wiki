@@ -36,4 +36,6 @@ I worked on two different tasks these two weeks. The first was rather easy, I re
 Overall, this was a very good sprint. Unfortunately, this is our last, and I am definitely going to miss everybody :'( 
 
 ### Overall team
+This was for sure our most chill and funniest sprint since we were a bit creative in making our video and presentation. The tasks were mainly about refactoring, fixing the remaining bugs, and increasing the coverage. We can say that we clearly succeeded in fulfilling all of the requirements and having a fully functional and beautiful app. 
 
+Overall, we are very happy and sad at the same time. Happy because we were able to produce an amazing and very useful app without any previous skills in android and sad because it's the end of a beautiful experience. SDP not only made us android experts but also created lifetime friendships with amazing people!
