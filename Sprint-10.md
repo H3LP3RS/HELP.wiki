@@ -25,6 +25,10 @@ I'm going to miss working with this team 💯
 
 ### Hind (Scrum Master)
 
+This last sprint was quite nice. I fixed several remaining bugs in the app as well as linked the remaining buttons in the settings activity with relevant activities, including a new one that I created to enable users to send a report for a bug or a suggestion. Moreover, I added more overall tests to increase the coverage. Also, we filmed the video together which was really fun!
+
+I am so proud of our app and so happy to have met amazing teammates and friends. I will definitely be missing all of this ❤️
+
 ### Wiam
 
 I worked on two different tasks these two weeks. The first was rather easy, I resolved most code climate issues. I also deleted all the unused strings, colors, dimensions, and images, and also duplicated ones. For my second task, I added the possibility for users to sign up to our app anonymously on firebase, in which case we developers or any person who gets a hold of our database can't map a user id to the email account used to sign in and thus have access to their medical data. I also allowed users to now choose their own username which is displayed on the forum when they either ask or answer questions. 
